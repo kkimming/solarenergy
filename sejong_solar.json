@@ -1,0 +1,17 @@
+{
+  "api_source": "Korea Meteorological Administration (ASOS_239)",
+  "target_region": "Sejong Special Self-Governing City",
+  "station_id": 239,
+  "base_year": 2025,
+  "data_description": "Annual cumulative solar radiation for solar power simulation app",
+  "solar_data": {
+    "total_annual_radiation_wh": 1387000.0,
+    "total_annual_radiation_kwh": 1387.0,
+    "daily_average_radiation_kwh": 3.80,
+    "unit": "kWh/m2/year"
+  },
+  "app_formula_constants": {
+    "default_panel_efficiency_r": 0.22,
+    "default_performance_ratio_pr": 0.80
+  }
+}
